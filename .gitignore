@@ -1,0 +1,17 @@
+# Ambiente Virtual Python
+sentinela-iot/
+venv/
+__pycache__/
+
+# Banco de Dados
+*.db
+*.sqlite3
+
+# Node e React
+node_modules/
+dist/
+.env
+
+# Arduino/ESP32
+*.bin
+*.elf

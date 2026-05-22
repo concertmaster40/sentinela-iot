@@ -1,0 +1,29 @@
+.container { padding: 40px; }
+.header { margin-bottom: 30px; }
+.header p { color: #94a3b8; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid transparent; /* A cor entra via JS */
+  transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-3px); }
+
+/* Classes que o React vai injetar */
+.status-ok { border-left-color: #22c55e; }
+.status-alerta { border-left-color: #ef4444; }
+
+.dados { font-size: 24px; font-weight: bold; margin: 15px 0; }
+.mac { font-size: 12px; color: #94a3b8; }
+
+/* Textos de rodapé */
+.badge-ok { color: #22c55e; font-weight: bold; }
+.badge-alerta { color: #ef4444; font-weight: bold; }
